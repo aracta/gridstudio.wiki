@@ -98,7 +98,7 @@ https://github.com/ricklamers/gridstudio/blob/master/examples/estimate_normal.py
 
 在开发这个工具的初期，他发现有很多项目都提供了类似的功能。
 
-首先，有一个叫作 xlwings（https://www.xlwings.org/）的插件将 Python 直接集成到 Excel 中。尽管它并不是真的将电子表格和 Python 集成到单个产品中，但确实为用户提供了一个完整的 Excel 开发环境。
+首先，有一个叫作 xlwings（ https://www.xlwings.org/ ）的插件将 Python 直接集成到 Excel 中。尽管它并不是真的将电子表格和 Python 集成到单个产品中，但确实为用户提供了一个完整的 Excel 开发环境。
 
 其次，Python 已经从 IPython 转向了 Jupyter Notebooks，为数据科学家提供了一个很好的开发环境。虽然它仍然缺乏电子表格功能，但对于初级数据科学家来说仍然很有吸引力。
 
@@ -106,7 +106,7 @@ https://github.com/ricklamers/gridstudio/blob/master/examples/estimate_normal.py
 
 Grid Studio 的项目地址：
 
-https://github.com/ricklamers/gridstudio。
+https://github.com/ricklamers/gridstudio 。
 
 开发者评价
 
@@ -137,4 +137,4 @@ Python 语法自动完成。
 
 克隆代码库：git clone https://github.com/ricklamers/gridstudio
 运行 bash 脚本（在 Windows 上使用 Git Bash）：cd gridstudio && ./run.sh
-在浏览器中打开http://127.0.0.1:8080
+在浏览器中打开 http://127.0.0.1:8080
